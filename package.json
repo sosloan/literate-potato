@@ -1,0 +1,55 @@
+{
+  "name": "orchard-traders-marketing",
+  "version": "1.0.0",
+  "description": "Influencer marketing and affiliate system for OrchardTraders betting platform",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "bot:start": "node bot/discord-marketing-bot.js",
+    "compile:contracts": "hardhat compile",
+    "deploy:contracts": "hardhat run scripts/deploy.js --network",
+    "test:contracts": "hardhat test"
+  },
+  "keywords": [
+    "betting",
+    "affiliate",
+    "marketing",
+    "blockchain",
+    "nft",
+    "discord",
+    "influencer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "ethers": "^6.9.0",
+    "nodemailer": "^6.9.8",
+    "twilio": "^4.20.0",
+    "twitter-api-v2": "^1.15.1",
+    "node-twitch-api": "^1.0.0",
+    "qrcode": "^1.5.3",
+    "handlebars": "^4.7.8",
+    "cron": "^3.1.6",
+    "firebase-admin": "^12.0.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "canvas": "^2.11.2",
+    "sharp": "^0.33.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^3.0.0",
+    "vite": "^5.0.0",
+    "svelte": "^4.2.0",
+    "hardhat": "^2.19.0",
+    "@openzeppelin/contracts": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+

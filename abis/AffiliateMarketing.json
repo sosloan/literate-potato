@@ -1,0 +1,20 @@
+[
+  "function registerAffiliate(string memory code, string memory socialHandle) external returns (uint256)",
+  "function trackReferral(string memory code, address user, uint256 betAmount) external",
+  "function withdrawCommission() external",
+  "function verifyInfluencer(string memory code) external",
+  "function affiliates(string) view returns (address wallet, string code, uint256 tier, uint256 totalReferred, uint256 totalVolume, uint256 commission, uint256 earnings, bool verified, string socialHandle, uint256 nftTokenId)",
+  "function walletToCode(address) view returns (string)",
+  "function pendingWithdrawals(address) view returns (uint256)",
+  "function TIER_BRONZE_THRESHOLD() view returns (uint256)",
+  "function TIER_SILVER_THRESHOLD() view returns (uint256)",
+  "function TIER_GOLD_THRESHOLD() view returns (uint256)",
+  "function TIER_DIAMOND_THRESHOLD() view returns (uint256)",
+  "event AffiliateRegistered(address indexed wallet, string code)",
+  "event ReferralTracked(string indexed code, address user, uint256 amount)",
+  "event CommissionPaid(string indexed code, uint256 amount)",
+  "event TierUpgraded(string indexed code, uint256 newTier)",
+  "event NFTMinted(address indexed affiliate, uint256 tokenId)"
+]
+
+

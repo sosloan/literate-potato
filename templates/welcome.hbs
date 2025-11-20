@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to OrchardTraders</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    .container {
+      background: white;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .logo {
+      max-width: 200px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      color: #667eea;
+      margin: 0;
+    }
+    .bonus-box {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 25px;
+      border-radius: 10px;
+      text-align: center;
+      margin: 30px 0;
+    }
+    .bonus-amount {
+      font-size: 48px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+    .cta-button {
+      display: inline-block;
+      background: #667eea;
+      color: white;
+      padding: 15px 30px;
+      text-decoration: none;
+      border-radius: 5px;
+      margin: 20px 0;
+      font-weight: bold;
+    }
+    .features {
+      margin: 30px 0;
+    }
+    .feature {
+      margin: 15px 0;
+      padding-left: 30px;
+      position: relative;
+    }
+    .feature:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #667eea;
+      font-weight: bold;
+      font-size: 20px;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #666;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="cid:logo" alt="OrchardTraders Logo" class="logo">
+      <h1>Welcome, {{user.name}}! 🎉</h1>
+    </div>
+    
+    <p>Thank you for joining OrchardTraders! We're excited to have you on board.</p>
+    
+    <div class="bonus-box">
+      <div>Your Welcome Bonus</div>
+      <div class="bonus-amount">$50</div>
+      <div>in Free Betting Credits</div>
+    </div>
+    
+    <p>Use code <strong>WELCOME50</strong> to claim your bonus when you make your first deposit.</p>
+    
+    <div class="features">
+      <h3>What you get:</h3>
+      <div class="feature">50% bonus on your first deposit</div>
+      <div class="feature">Exclusive access to premium betting markets</div>
+      <div class="feature">Real-time odds and live betting</div>
+      <div class="feature">24/7 customer support</div>
+      <div class="feature">NFT rewards for active traders</div>
+    </div>
+    
+    <div style="text-align: center;">
+      <a href="https://bet.example.com?ref=WELCOME50" class="cta-button">Claim Your Bonus Now</a>
+    </div>
+    
+    <p>If you have any questions, don't hesitate to reach out to our support team.</p>
+    
+    <p>Happy betting!<br>The OrchardTraders Team</p>
+    
+    <div class="footer">
+      <p>You're receiving this email because you signed up for OrchardTraders.</p>
+      <p><a href="{{unsubscribeLink}}">Unsubscribe</a> | <a href="{{preferencesLink}}">Email Preferences</a></p>
+    </div>
+  </div>
+</body>
+</html>
+
+
